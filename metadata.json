@@ -1,0 +1,8 @@
+{
+  "name": "SentinelAI - Agentic Threat Modeling & Security Workbench",
+  "description": "User-authenticated cognitive journaling and reflection application using Gemini 3.6 Flash and Cloud Firestore with 5-zone threat modeling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
